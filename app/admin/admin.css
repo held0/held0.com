@@ -185,3 +185,14 @@ body:has(.admin) footer a { color: var(--muted); }
   .soon .what { flex-basis: 100%; }
   .mobile-sort { display: block; }
 }
+
+/* Besucher-Übersicht (/admin/besucher) */
+.table-wrap { overflow-x: auto; }
+.visitors th, .visitors td { padding: 0.45rem 0.6rem; border-bottom: 1px solid var(--line); text-align: left; white-space: nowrap; }
+.visitors .num { text-align: right; }
+.visitors .up { color: #1e8a4c; }
+.visitors .down { color: var(--warn); }
+.visitors .note { color: var(--muted); font-size: 0.78rem; }
+.visitors tfoot th { border-top: 2px solid var(--line); border-bottom: 0; }
+.visitors .spark { color: var(--muted); display: block; }
+.admin .hint { color: var(--muted); font-size: 0.8rem; margin-top: 1rem; max-width: 70ch; }

@@ -244,6 +244,7 @@ export default function AdminApp({ initial, today }: { initial: Abo[]; today: st
       <header className="admin-head">
         <h1>Abos &amp; laufende Kosten</h1>
         <div className="admin-actions">
+          <a href="/admin/besucher" className="ghost">Besucher</a>
           <form method="post" action="/admin/api/logout"><button type="submit" className="ghost">Abmelden</button></form>
         </div>
       </header>
